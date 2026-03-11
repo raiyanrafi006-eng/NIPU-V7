@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NIPU — Friendly Chat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="avatar">নিপু</div>
+      <div class="title">
+        <h1>NIPU</h1>
+        <p class="subtitle">ALWAYS HERE FOR YOU ✨</p>
+      </div>
+    </header>
+
+    <main id="chat" class="chat">
+      <div class="message bot">
+        <div class="bubble">
+          <strong>নিপু:</strong> হ্যালো! আমি নিপু। কেমন আছো তুমি? 🌸
+        </div>
+      </div>
+    </main>
+
+    <footer class="composer">
+      <input id="input" placeholder="নিপুকে কিছু বলো... (Say something to Nipu...)" />
+      <button id="send">Send</button>
+    </footer>
+
+    <div class="quick-actions">
+      <button data-action="coffee">Coffee break</button>
+      <button data-action="joke">Tell a joke</button>
+      <button data-action="goodnight">Good night</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

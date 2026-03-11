@@ -1,0 +1,98 @@
+:root{
+  --bg:#fff0f6;
+  --card:#fff;
+  --accent:#ff6fa3;
+  --muted:#6b6b6b;
+  --bubble:#ffe6f0;
+  --radius:14px;
+  font-family: "Inter", "Noto Sans Bengali", system-ui, sans-serif;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:linear-gradient(180deg,#fff0f6 0%, #fff 100%);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:100vh;
+  color:#222;
+}
+
+.app{
+  width:380px;
+  max-width:95%;
+  background:var(--card);
+  border-radius:18px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.08);
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+}
+
+.topbar{
+  display:flex;
+  gap:12px;
+  align-items:center;
+  padding:16px;
+  background:linear-gradient(90deg,var(--accent),#ff9acb);
+  color:white;
+}
+
+.avatar{
+  width:52px;height:52px;border-radius:12px;
+  background:rgba(255,255,255,0.18);
+  display:flex;align-items:center;justify-content:center;
+  font-weight:700;font-size:14px;
+}
+
+.title h1{margin:0;font-size:18px}
+.subtitle{margin:0;font-size:12px;opacity:0.95}
+
+.chat{
+  padding:16px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  height:420px;
+  overflow:auto;
+  background:linear-gradient(180deg, rgba(255,245,250,0.6), transparent);
+}
+
+.message{display:flex}
+.message.bot{justify-content:flex-start}
+.message.user{justify-content:flex-end}
+
+.bubble{
+  max-width:78%;
+  background:var(--bubble);
+  padding:10px 14px;
+  border-radius:12px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.03);
+  font-size:14px;
+}
+
+.composer{
+  display:flex;
+  gap:8px;
+  padding:12px;
+  border-top:1px solid rgba(0,0,0,0.04);
+}
+
+.composer input{
+  flex:1;padding:10px 12px;border-radius:10px;border:1px solid rgba(0,0,0,0.06);
+  font-size:14px;
+}
+
+.composer button{
+  background:var(--accent);color:white;border:none;padding:10px 14px;border-radius:10px;
+  cursor:pointer;font-weight:600;
+}
+
+.quick-actions{
+  display:flex;gap:8px;padding:12px;justify-content:center;
+}
+
+.quick-actions button{
+  background:transparent;border:1px solid rgba(0,0,0,0.06);padding:8px 12px;border-radius:10px;cursor:pointer;
+}
